@@ -1,0 +1,7 @@
+node_modules/
+.env
+reports/
+.zap/
+coverage/
+*.sqlite
+.DS_Store
